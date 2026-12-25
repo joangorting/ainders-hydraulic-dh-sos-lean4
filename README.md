@@ -45,3 +45,7 @@ bash ../scripts/verify_4kernels.sh ../verify_local
 ```
 
 The companion `v1.0.0` release archive (distributed via GitHub Releases and Zenodo alongside this repository) contains the technical paper (`dk11_grundfos_danfoss_sos.pdf`), exact-rational Clarabel SDP synthesis and multi-loop scaling scripts (`synthesize_dk11_certs.py`, `gen_dk11_lean_certs.py`, `export_numerical_benchmarks.py`), numerical data (`certs_dk11.json`, `numerical_benchmarks.json`), rounding diagnostics (`docs/cert_synthesis.log`), prior-art audit (`docs/PRIOR_ART_AUDIT.md`), and full multi-kernel verification receipts (`verify_run4/`).
+
+## AI-Assisted Research & Verification Disclosure
+
+This work was conducted by **Anders Houlberg** (Research Lead, Ainders Math Lab, Copenhagen, Denmark) using Ainders Math Lab's AI-assisted mathematical research and formal-verification workflow, covering literature analysis, search-heuristic engineering, formalization, code synthesis, and independent multi-model adversarial review. Every mathematical claim and certificate in this repository is independently machine-checked by formal proof kernels and/or deterministic external verifiers, and the human author takes full responsibility for the release.
